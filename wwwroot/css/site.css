@@ -1,0 +1,26 @@
+:root { --bg:#f7fafc; --card:#fff; --text:#102a43; --muted:#627d98; --brand:#0f766e; --line:#e2e8f0; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Inter,Segoe UI,Arial,sans-serif; background:linear-gradient(135deg,#ecfeff,#f8fafc); color:var(--text); }
+.shell { max-width:1180px; margin:0 auto; padding:36px 20px; }
+.hero { display:flex; justify-content:space-between; gap:24px; align-items:stretch; margin-bottom:24px; }
+.eyebrow { color:var(--brand); font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+h1 { margin:.2rem 0; font-size:42px; }
+.hero p { color:var(--muted); max-width:680px; }
+.stats-card, .chat-card, .chart-card { background:rgba(255,255,255,.86); border:1px solid var(--line); box-shadow:0 20px 50px rgba(15,23,42,.08); border-radius:24px; }
+.stats-card { min-width:300px; padding:20px; display:grid; gap:10px; }
+.stats-card span { color:var(--muted); font-size:13px; }
+.stats-card b { background:#f0fdfa; padding:10px 12px; border-radius:14px; }
+.app-grid { display:grid; grid-template-columns:1.2fr .8fr; gap:24px; }
+.chat-card { min-height:620px; display:flex; flex-direction:column; overflow:hidden; }
+.messages { flex:1; padding:22px; overflow:auto; display:flex; flex-direction:column; gap:14px; }
+.message { max-width:84%; padding:14px 16px; border-radius:18px; line-height:1.45; white-space:pre-wrap; }
+.message.user { margin-left:auto; background:var(--brand); color:#fff; border-bottom-right-radius:6px; }
+.message.bot { background:#f1f5f9; border-bottom-left-radius:6px; }
+.composer { display:flex; gap:12px; padding:18px; border-top:1px solid var(--line); background:#fff; }
+.composer input { flex:1; border:1px solid var(--line); border-radius:16px; padding:14px 16px; font-size:15px; }
+.composer button { border:0; background:var(--brand); color:white; padding:0 22px; border-radius:16px; font-weight:700; cursor:pointer; }
+.chart-card { padding:22px; min-height:620px; }
+.chart-card h2 { margin-top:0; }
+.sources { margin-top:18px; color:var(--muted); font-size:13px; display:grid; gap:8px; }
+.source { padding:8px 10px; border-radius:10px; background:#f8fafc; border:1px solid var(--line); }
+@media(max-width:900px){ .hero,.app-grid{grid-template-columns:1fr; display:grid;} h1{font-size:32px;} }

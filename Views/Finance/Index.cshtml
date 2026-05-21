@@ -1,0 +1,35 @@
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<section class="shell">
+    <div class="hero">
+        <div>
+            <p class="eyebrow">Excel + RAG + OpenAI</p>
+            <h1>Personal Finance RAG Pro</h1>
+            <p>Ask questions against your yearly Excel transactions. Request a pie chart to visualize spending by category.</p>
+        </div>
+        <div class="stats-card">
+            <span>Sample prompts</span>
+            <b>“How much did I spend on groceries?”</b>
+            <b>“Show pie chart by category.”</b>
+            <b>“What were my top travel expenses?”</b>
+        </div>
+    </div>
+
+    <div class="app-grid">
+        <section class="chat-card">
+            <div id="messages" class="messages">
+                <div class="message bot">Hi! Ask me about your personal finance Excel file.</div>
+            </div>
+            <form id="chatForm" class="composer">
+                <input id="userMessage" placeholder="Ask about spending, savings, merchants, or categories..." autocomplete="off" />
+                <button type="submit">Ask</button>
+            </form>
+        </section>
+        <section class="chart-card">
+            <h2 id="chartTitle">Category chart</h2>
+            <canvas id="categoryChart"></canvas>
+            <div id="sources" class="sources"></div>
+        </section>
+    </div>
+</section>
